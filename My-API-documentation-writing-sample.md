@@ -28,6 +28,6 @@ Check the balance on a credit card
 
 ### Balance 
 You can use the balance request to find out the available amount on a credit card.
-To do this, a GET operation can be performed for this request.
+To do this, a `GET` operation can be performed for this request.
 End-point operation for this request:
-{{baseUrl}}/v1/balance
+`**{{baseUrl}}/v1/balance**`
