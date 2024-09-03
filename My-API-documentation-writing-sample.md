@@ -10,18 +10,18 @@ The API is known for its developer-friendly approach, featuring well-documented 
 In essence, Stripe API simplifies the complexities of payment processing, allowing businesses to focus on growth and customer experience while ensuring secure and efficient transactions.
 ##How to connect to the Stripe
 To connect to the Stripe API you need to use the following link: https://api.stripe.com 
-You also need need to register for an account on stripe.com to be able to get full access.
+You also need to register for an account on stripe.com to be able to get full access.
 ## How to authenticate to the Stripe API
-You can authenticate to Stripe API by obtaining the secret keys by entering your Stripe account and searching for secret keys by using the search option and entering api keys. Stripe API supports different types of authentication such as bearer authentication and using the secret keys, the token.
+You can authenticate to Stripe API by obtaining the secret keys by entering your Stripe account and searching for secret keys by using the search option and entering API keys. Stripe API supports different types of authentication such as bearer authentication and using the secret keys, the token.
 
-Requests and responses of the Stripe APIs
+##Requests and responses of the Stripe APIs
 The following could be the different types of requests:
 Creating a Charge request
 Retrieving a customer
 Creating a refund request
 A status 200 code response would show that the request was successful
 
-Functionality
+##Functionality
 What can one do using the Stripe API?
 As a developer using Stripe API you can:
 Check the balance on a credit card
