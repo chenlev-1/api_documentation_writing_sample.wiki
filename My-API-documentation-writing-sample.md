@@ -12,7 +12,7 @@ In essence, Stripe API simplifies the complexities of payment processing, allowi
 To connect to the Stripe API you need to use the following link: https://api.stripe.com 
 You also need need to register for an account on stripe.com to be able to get full access.
 ## How to authenticate to the Stripe API
-You caan authenticate to Stripe API by obtaining the secret keys by entering your Stripe account and searching for secret keys by using the search option and entering api keys. Stripe API supports different types of authentication such as bearer authentication and using the secret keys, the token.
+You can authenticate to Stripe API by obtaining the secret keys by entering your Stripe account and searching for secret keys by using the search option and entering api keys. Stripe API supports different types of authentication such as bearer authentication and using the secret keys, the token.
 
 Requests and responses of the Stripe APIs
 The following could be the different types of requests:
