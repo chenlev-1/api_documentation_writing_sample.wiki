@@ -8,7 +8,7 @@ Stripe API is a robust and widely-used platform that allows businesses to handle
 The API is known for its developer-friendly approach, featuring well-documented resources, libraries for multiple programming languages, and a strong focus on security and compliance. It also offers advanced features like subscription billing, invoicing, fraud prevention, and global scalability, making it a go-to solution for businesses of all sizes.
 
 In essence, Stripe API simplifies the complexities of payment processing, allowing businesses to focus on growth and customer experience while ensuring secure and efficient transactions.
-##How to connect to the Stripe
+## How to connect to the Stripe
 To connect to the Stripe API you need to use the following link: https://api.stripe.com 
 You also need to register for an account on stripe.com to be able to get full access.
 ## How to authenticate to the Stripe API
