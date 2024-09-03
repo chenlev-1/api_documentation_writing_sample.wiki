@@ -31,6 +31,7 @@ You can use the balance request to find out the available amount on a credit car
 To do this, a `GET` operation can be performed for this request.
 End-point operation for this request:
 `**{{baseUrl}}/v1/balance**`
+### Responses 
 Responses will return standard codes.
 Response Code 200 OK
 {
@@ -55,3 +56,6 @@ Response Code 200 OK
         }
     ]
 }
+
+### Parameters
+parameter1
