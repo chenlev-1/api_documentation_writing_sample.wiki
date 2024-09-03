@@ -57,5 +57,3 @@ Response Code 200 OK
     ]
 }
 
-### Parameters
-parameter1
