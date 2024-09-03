@@ -30,23 +30,4 @@ Check the balance on a credit card
 You can use the balance request to find out the available amount on a credit card.
 To do this, a GET operation can be performed for this request.
 End-point operation for this request:
-1. Payment Processing
-Charge Creation: Accept payments by creating charges against a customer’s payment method, such as credit or debit cards, digital wallets, etc.
-Recurring Payments: Set up and manage subscriptions for recurring billing, including handling different billing cycles and payment schedules.
-Refunds: Issue refunds for previously processed payments, either partially or in full.
-2. Customer Management
-Customer Creation: Create and manage customer profiles, which can include storing multiple payment methods, billing information, and preferences.
-Customer Retrieval: Access and manage customer details, including viewing transaction history, payment methods, and subscriptions.
-Customer Updates: Update customer information such as email, billing address, or default payment method.
-3. Subscription Management
-Plan and Subscription Management: Create and manage subscription plans, upgrade or downgrade subscriptions, and handle cancellations or renewals.
-Billing and Invoicing: Automatically generate and send invoices for subscriptions, including handling prorated charges and discounts.
-Trial Periods: Offer free or discounted trial periods before billing customers for subscriptions.
-4. Payment Methods
-Payment Method Management: Add, update, or delete payment methods stored for customers, including credit cards, bank accounts, and digital wallets.
-Payment Intent Creation: Manage complex payment flows, including pre-authorizations, multi-payment attempts, and payment confirmation steps.
-5. Financial Reporting and Analytics
-Balance and Transaction History: Retrieve the balance on your Stripe account, including transaction histories, payouts, and fees.
-Reconciliation: Access detailed reports for payouts, fees, and disputes, allowing for precise financial reconciliation.
-
-
+{{baseUrl}}/v1/balance
